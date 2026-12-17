@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./style.css" />
+
+    <title>Frontend Mentor | Typing Speed Test</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="starter">
+          <div class="logo">
+            <img
+              src="assets/images/logo-large.svg"
+              alt="logo-large"
+              class="logoLarge"
+            />
+            <img
+              src="assets/images/logo-small.svg"
+              alt="logo-small"
+              class="logoSmall"
+            />
+          </div>
+          <div class="best flex">
+            <img
+              src="assets/images/icon-personal-best.svg"
+              alt="best"
+              class="imgbest"
+            />
+            <div class="bestTalk flex">
+              <p class="talk">Best:</p>
+              <p class="talkdesk">Personal best:</p>
+              <p class="bestScore">
+                <span class="bestScore-Count">0 </span>WPM
+              </p>
+            </div>
+          </div>
+        </div>
+        <nav class="flex">
+          <div class="state flex">
+            <div class="wpm">
+              <p>WPM:</p>
+              <p class="count wpmCount">0</p>
+            </div>
+            <div class="acc">
+              <p>accuracy:</p>
+              <p class="count accCount">0%</p>
+            </div>
+            <div class="time">
+              <p>time:</p>
+              <p class="count timeCount">1:00</p>
+            </div>
+          </div>
+          <div class="choose">
+            <div class="dif">
+              <button class="difdrop" type="button">
+                <span class="diftalk">hard</span>
+                <img src="assets/images/icon-down-arrow.svg" alt="" />
+              </button>
+              <div class="dropChild difchild">
+                <label for="hard">
+                  <input
+                    id="hard"
+                    type="radio"
+                    checked
+                    name="dif"
+                    value="hard"
+                  />
+                  hard
+                </label>
+                <label for="medium">
+                  <input id="medium" type="radio" name="dif" value="medium" />
+                  medium
+                </label>
+                <label for="easy">
+                  <input id="easy" type="radio" name="dif" value="easy" /> easy
+                </label>
+              </div>
+            </div>
+            <div class="mode">
+              <button class="modedrop" type="button">
+                <span class="modetalk">timed (60s)</span>
+                <img src="assets/images/icon-down-arrow.svg" alt="" />
+              </button>
+              <div class="dropChild modechild">
+                <label for="timed">
+                  <input
+                    id="timed"
+                    type="radio"
+                    checked
+                    name="time"
+                    value="timed (60s)"
+                  />
+                  timed (60s)
+                </label>
+                <label for="passage">
+                  <input
+                    id="passage"
+                    type="radio"
+                    name="time"
+                    value="passage"
+                  />
+                  passage
+                </label>
+              </div>
+            </div>
+          </div>
+          <!-- ---------------------------------- -->
+
+          <div class="choose2">
+            <div class="dif2">
+              <p>difficulty:</p>
+              <div class="difbtn">
+                <button class="dif2hard" type="button">hard</button>
+                <button class="dif2medium" type="button">medium</button>
+                <button class="dif2easy" type="button">easy</button>
+              </div>
+            </div>
+            <div class="mode2">
+              <p>mode:</p>
+              <div class="modebtn">
+                <button class="mode2time" type="button">timed (60s)</button>
+                <button class="mode2assage" type="button">passage</button>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </header>
+    </div>
+
+    <!--<footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </footer>-->
+    <script src="script.js"></script>
+  </body>
+</html>
